@@ -1,0 +1,7 @@
+FORJA MEDIEVAL - Fabric 1.21.1 (codigo fuente)
+Requisitos: Java 21. Abre esta carpeta en IntelliJ IDEA (Open como proyecto Gradle)
+o ejecuta en una terminal:  gradlew build   (Windows: gradlew.bat build)
+El .jar queda en build/libs/ (usa el que NO termina en -sources). Ponlo en .minecraft/mods
+junto con Fabric Loader y Fabric API.
+Uso: pon un yunque, abrelo y pulsa el boton "Forja" a su derecha.
+Si el build da errores, mandame el texto completo y lo corrijo.
